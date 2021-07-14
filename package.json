@@ -2,10 +2,10 @@
 	"license": "AGPL-3.0-only",
 	"scripts": {
 		"commit": "git commit -m 'docs: Modifications'",
-		"upgrade": "pnpm upgrade -L",
 		"deps": "git commit -m 'chore: dependencies'",
 		"push": "git push",
 		"stage": "git add -A",
+		"upgrade": "pnpm upgrade -L",
 		"wiki": "run-s -c stage commit upgrade stage deps push"
 	},
 	"dependencies": {
