@@ -1,0 +1,1 @@
+[Schulport](https://schulport.com) | [API](https://docs.schulport.com/) | [Wiki](https://github.com/3x071c/Schulport/wiki) | [Wiki (German)](https://translate.google.com/translate?sl=en&tl=de&u=https://github.com/3x071c/Schulport/wiki/) | [Source Code](https://github.com/3x071c/Schulport) | [Download](https://github.com/3x071c/Schulport/archive/refs/heads/trunk.zip)
